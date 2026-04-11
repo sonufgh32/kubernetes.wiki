@@ -118,3 +118,20 @@ spec:
     - port: 80
       targetPort: 80
       nodePort: 30007
+```
+
+--
+
+🔄 Quick Summary Table
+
+Component | Location | Purpose
+-- | -- | --
+API Server | Master | Entry point
+etcd | Master | Data storage
+Scheduler | Master | Pod placement
+Controller Manager | Master | State management
+Cloud Controller | Master | Cloud integration
+Kubelet | Worker | Node agent
+Kube Proxy | Worker | Networking
+Container Runtime | Worker | Runs containers
+Pods | Worker | App execution
