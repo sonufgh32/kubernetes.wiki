@@ -120,7 +120,7 @@ spec:
       nodePort: 30007
 ```
 
---
+---
 
 ## 🔄 Quick Summary Table
 
