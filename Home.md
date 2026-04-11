@@ -122,7 +122,7 @@ spec:
 
 --
 
-🔄 Quick Summary Table
+## 🔄 Quick Summary Table
 
 Component | Location | Purpose
 -- | -- | --
