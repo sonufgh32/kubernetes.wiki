@@ -12,19 +12,18 @@ A **Pod** is the **smallest deployable unit** in Kubernetes.
 
 ---
 
-## 🏗️ Pod Architecture
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Pod
---
-Container 1
-Container 2
-------------------
-Shared Network
-Shared Storage
-+----------------------+
+🎯 Interview Quick Points
+- Pod = smallest unit in Kubernetes
+- One Pod = one IP
+- Containers inside Pod share network
+- Pods are ephemeral
+- Managed via Deployment/ReplicaSet
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+---
+
+🧠 Best Practices
+- Avoid creating standalone Pods in production
+- Use resource limits
+- Use probes for reliability
+- Prefer single-container Pods unless needed
+- Use labels for organization
