@@ -2,7 +2,6 @@
 
 ## 🧭 Overview
 - [[Home]]
-- [[Introduction to Kubernetes]]
 - [[Kubernetes Architecture]]
 
 ---
